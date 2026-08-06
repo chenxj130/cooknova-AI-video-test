@@ -1,0 +1,70 @@
+# ---- Python / Node ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+node_modules/
+dist/
+build/
+
+# ---- Editor / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- Secrets & Local ----
+.env
+.env.local
+*.key
+*.pem
+*.local.sqlite
+byok_keys.json
+# ---- Build output ----
+*.log
+*.pid
+*.seed
+.coverage
+htmlcov/
+.pytest_cache/
+.ruff_cache/
+
+# ---- Uploads (user originals) ----
+uploads/
+
+# ---- Sidecar runtime data (per user) ----
+.ai_platform/
+.ai_platform_alpha/
+.ai_platform_beta/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# ---- Tar/Zip backups for manual transfer ----
+*.tar.gz
+*.zip
+*.bak
+
+# ---- Generated Coverage / Type-check ----
+.coverage
+.coverage.*
+coverage.xml
+*.tsbuildinfo
+.turbo/
+
+# ---- Mobile Build (Capacitor) ----
+client/android/app/build/
+client/android/build/
+client/android/.gradle/
+client/android/local.properties
+client/android/app/release/
+client/ios/App/Pods/
+client/ios/App/build/
+client/ios/App/*.xcworkspace/xcuserdata/
+
+# ---- Documents / notes ----
+*.swp
+*.swo
+*~

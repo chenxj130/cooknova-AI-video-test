@@ -1,0 +1,19 @@
+fastapi==0.118.0
+uvicorn[standard]==0.34.0
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.0
+redis[hiredis]==5.2.1
+celery[redis]==5.4.0
+pydantic[email]==2.10.5
+pydantic-settings==2.7.1
+# 安全审计 C-6 (2026-08-06): 由 python-jose 切换为 pyjwt
+# 原因: python-jose 多个未修复 PYSEC (PYSEC-2025-185); ecdsa 0.19.2 未修复
+# pyjwt 是 active maintained 的 JWT 实现，httpx 已知迁移路径
+pyjwt[crypto]==2.10.1
+passlib[bcrypt]==1.7.4
+# 安全审计 C-6: python-multipart 0.0.20 五个 PYSEC (1852/3036/3037/3038/3039/3040)
+python-multipart>=0.0.31,<0.1.0
+httpx==0.28.1
+# 安全审计 C-6: starlette 0.48.0+ 已修复 PYSEC-2026-161/248/249；fastapi 0.118 自动拉取满足版本
+# 不再显式锁 starlette>=1.0.0（避免破坏 fastapi 兼容性），改通过 fastapi 间接约束
