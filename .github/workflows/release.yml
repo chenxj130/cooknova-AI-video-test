@@ -1,0 +1,35 @@
+name: Release
+
+# 打 tag 时自动构建 + 写 release notes
+on:
+  push:
+    tags: ['v*']
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 读 changelog
+        run: |
+          if [ -f docs/RELEASE_NOTES.md ]; then
+            cat docs/RELEASE_NOTES.md
+          else
+            echo "Release notes not found"
+          fi
+
+      - name: 打包 Source
+        run: |
+          tar -czf ai-platform-${{ github.ref_name }}.tar.gz \
+              --exclude='.git' --exclude='node_modules' --exclude='__pycache__' \
+              --exclude='*.db' --exclude='.ai_platform*' \
+              .
+
+      - name: 上传 Release Asset
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ai-platform-${{ github.ref_name }}.tar.gz
+          generate_release_notes: true
