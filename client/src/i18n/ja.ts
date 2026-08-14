@@ -1,4 +1,27 @@
 export default {
+  app: {
+    title: "CookNova AI",
+  },
+  nav: {
+    workbench: "ワークベンチ",
+    shortDrama: "ショートドラマ",
+    ecomSuit: "EC 素材セット",
+    repaint: "リペイント",
+    aiCreate: "AI 制作",
+    text: "テキスト生成",
+    image: "画像生成",
+    video: "動画生成",
+    music: "音楽生成",
+    tts: "音声合成",
+    enhanceEdit: "強化編集",
+    sensitive: "センシティブ",
+    localTools: "ローカルツール",
+    system: "システム",
+    cloudTasks: "クラウドタスク",
+    pricing: "料金プラン",
+    profile: "プロフィール",
+    settings: "設定",
+  },
   local: {
     title: "ローカルツール",
     intro: "MediaKit（FFmpeg）+ AutoCut + ローカルランタイム検出",

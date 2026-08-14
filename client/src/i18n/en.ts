@@ -1,4 +1,27 @@
 export default {
+  app: {
+    title: "CookNova AI",
+  },
+  nav: {
+    workbench: "Workbench",
+    shortDrama: "Short Drama",
+    ecomSuit: "E-com Suite",
+    repaint: "Repaint",
+    aiCreate: "AI Create",
+    text: "Text Gen",
+    image: "Image Gen",
+    video: "Video Gen",
+    music: "Music Gen",
+    tts: "TTS",
+    enhanceEdit: "Enhance & Edit",
+    sensitive: "Sensitive",
+    localTools: "Local Tools",
+    system: "System",
+    cloudTasks: "Cloud Tasks",
+    pricing: "Pricing",
+    profile: "Profile",
+    settings: "Settings",
+  },
   local: {
     title: "Local Tools",
     intro: "MediaKit (FFmpeg) + AutoCut + Local runtime probe",

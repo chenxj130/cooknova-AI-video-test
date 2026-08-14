@@ -1,4 +1,27 @@
 export default {
+  app: {
+    title: "CookNova AI",
+  },
+  nav: {
+    workbench: "워크벤치",
+    shortDrama: "숏드라마",
+    ecomSuit: "이커머스 세트",
+    repaint: "리페인트",
+    aiCreate: "AI 창작",
+    text: "텍스트 생성",
+    image: "이미지 생성",
+    video: "비디오 생성",
+    music: "음악 생성",
+    tts: "음성 합성",
+    enhanceEdit: "보정 편집",
+    sensitive: "민감 콘텐츠",
+    localTools: "로컬 도구",
+    system: "시스템",
+    cloudTasks: "클라우드 작업",
+    pricing: "요금제",
+    profile: "프로필",
+    settings: "설정",
+  },
   local: {
     title: "로컬 도구",
     intro: "MediaKit(FFmpeg) + AutoCut + 로컬 런타임 감지",

@@ -1,4 +1,27 @@
 export default {
+  app: {
+    title: "CookNova AI",
+  },
+  nav: {
+    workbench: "工作台",
+    shortDrama: "短劇影片",
+    ecomSuit: "電商套圖",
+    repaint: "重繪",
+    aiCreate: "AI 創作",
+    text: "文字生成",
+    image: "圖片生成",
+    video: "影片生成",
+    music: "音樂生成",
+    tts: "語音合成",
+    enhanceEdit: "增強編輯",
+    sensitive: "敏感內容",
+    localTools: "本地工具",
+    system: "系統",
+    cloudTasks: "雲端任務",
+    pricing: "定價",
+    profile: "個人中心",
+    settings: "設定",
+  },
   local: {
     title: "本地工具",
     intro: "MediaKit（FFmpeg）+ AutoCut（智能混剪）+ 本地運行環境探測",
